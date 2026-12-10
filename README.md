@@ -15,7 +15,7 @@ Portfolio of **Nishtha Kalia**, Computer Vision & Deep Learning Engineer (Medica
 | About | Focus, flagship project and approach |
 | Skills | Computer vision & deep learning, explainability & evaluation, programming & data, analytics & delivery |
 | Featured projects | Brain tumour MRI classification (NEURO//SCAN), BEED EEG seizure-type benchmark, pan-cancer TCGA classification, Responsible AI framework (UCI Adult) |
-| Research experience | IIT Ropar × NIELIT Ropar programme (programme project: brain tumour MRI classification) and research |
+| Research experience | IIT Ropar × NIELIT Ropar programme: capstone project (brain tumour MRI classification) and projects also built during the course (potato leaf disease YOLO11, BEED, pan-cancer) |
 | Publications | Six papers and preprints, each linked to its own page |
 | Agentic AI coding tools | Codex, Claude Code, Cursor, Devin and Google Antigravity with 5/5 personal ratings |
 | Experience, Education, Contact | Internships, qualifications, email, LinkedIn, GitHub, ORCID |

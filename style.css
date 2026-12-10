@@ -286,3 +286,6 @@ html.theme-anim,html.theme-anim *,html.theme-anim *::before,html.theme-anim *::a
   .tools{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tools li{min-width:0}
 }
+
+/* capstone subheading sits directly under the programme section title */
+.group.cap{margin-top:22px;padding-top:0;border-top:none}

@@ -147,7 +147,8 @@
 
 <section class="light" id="projects" aria-labelledby="h-projects">
   <div class="wrap">
-    <h2 id="h-projects">Featured projects</h2>
+    <h2 id="h-projects">Joint Certificate Programme in AI &amp; ML (IIT Ropar × NIELIT Ropar)</h2>
+    <h3 class="group cap" id="capstone-project">Capstone Project</h3>
     <div class="cards">
       <article class="card">
         <a class="shot" href="https://nishthaakalia.github.io/brain-tumor-mri-classification/"><img src="/assets/img/proj-brain.webp" width="960" height="600" loading="lazy" alt="NEURO//SCAN demo: MRI viewer with a Grad-CAM overlay, class probabilities and a written rationale"></a>
@@ -160,8 +161,18 @@
         </div>
       </article>
     </div>
-    <h3 class="group" id="research-projects">Research Projects</h3>
+    <h3 class="group" id="also-built">Also built during the course</h3>
     <div class="cards">
+      <article class="card">
+        <a class="shot" href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="/assets/img/proj-potato.webp" width="960" height="594" loading="lazy" alt="Potato leaf disease explorer: held-out test metrics and training curve"></a>
+        <div class="card-body">
+          <h3>Potato leaf disease classification with YOLO11: leakage-checked, explained</h3>
+          <p>Fine-tuned an ImageNet-pretrained YOLO11n-cls (Ultralytics) on the PlantVillage potato classes (early blight, late blight, healthy), after a difference-hash near-duplicate audit and a stratified group split, then explained its predictions with Grad-CAM.</p>
+          <ul class="kpis"><li><b>99.69%</b> held-out test top-1 (322/323)</li><li><b>0.998</b> macro-F1</li><li><b>4.5 ms</b> per image on CPU</li><li><b>0</b> near-duplicate groups across splits</li></ul>
+          <p class="stack">PyTorch · Ultralytics YOLO11 · Grad-CAM · scikit-learn</p>
+          <p class="links"><a class="btn primary sm" href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/">Live explorer</a><a class="btn sm" href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11">Repository</a></p>
+        </div>
+      </article>
       <article class="card">
         <a class="shot" href="https://nishthaakalia.github.io/beed-ml-study/"><img src="/assets/img/proj-beed.webp" width="960" height="645" loading="lazy" alt="BEED ML Study results explorer: overview and key statistics"></a>
         <div class="card-body">
@@ -180,16 +191,6 @@
           <ul class="kpis"><li><b>≤ 0.29 pt</b> accuracy change from leaky gene selection</li><li><b>89.6 / 94.7 / 99.4%</b> conformal coverage at 90 / 95 / 99% nominal</li><li><b>99.4%</b> macro-F1 with 10 training tumours per class</li></ul>
           <p class="stack">Python · scikit-learn · LightGBM · conformal prediction</p>
           <p class="links"><a class="btn primary sm" href="https://nishthaakalia.github.io/pan-cancer-classification/">Results explorer</a><a class="btn sm" href="https://github.com/nishthaakalia/pan-cancer-classification">Repository</a><a class="btn sm" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178">Preprint</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <a class="shot" href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="/assets/img/proj-potato.webp" width="960" height="594" loading="lazy" alt="Potato leaf disease explorer: held-out test metrics and training curve"></a>
-        <div class="card-body">
-          <h3>Potato leaf disease classification with YOLO11: leakage-checked, explained</h3>
-          <p>Fine-tuned an ImageNet-pretrained YOLO11n-cls (Ultralytics) on the PlantVillage potato classes (early blight, late blight, healthy), after a difference-hash near-duplicate audit and a stratified group split, then explained its predictions with Grad-CAM.</p>
-          <ul class="kpis"><li><b>99.69%</b> held-out test top-1 (322/323)</li><li><b>0.998</b> macro-F1</li><li><b>4.5 ms</b> per image on CPU</li><li><b>0</b> near-duplicate groups across splits</li></ul>
-          <p class="stack">PyTorch · Ultralytics YOLO11 · Grad-CAM · scikit-learn</p>
-          <p class="links"><a class="btn primary sm" href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/">Live explorer</a><a class="btn sm" href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11">Repository</a></p>
         </div>
       </article>
     </div>
@@ -247,7 +248,8 @@
     <div class="timeline">
       <article>
         <h3>IIT Ropar × NIELIT Ropar: 6-Month Industrial Training and Certification Program in AI &amp; ML</h3>
-        <p>Completed the joint programme. Programme project: <a href="https://nishthaakalia.github.io/brain-tumor-mri-classification/">Brain tumour MRI classification: leakage-aware, calibrated, explainable</a>.</p>
+        <p>Completed the joint programme. Capstone project: <a href="https://nishthaakalia.github.io/brain-tumor-mri-classification/">Brain tumour MRI classification: leakage-aware, calibrated, explainable</a> (<a href="https://github.com/nishthaakalia/brain-tumor-mri-classification">repository</a>).</p>
+        <p class="proj">Also built during the course: <a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/">Potato leaf disease classification with YOLO11</a>, <a href="https://nishthaakalia.github.io/beed-ml-study/">BEED EEG seizure-type study</a>, <a href="https://nishthaakalia.github.io/pan-cancer-classification/">Pan-cancer tumour-type classification</a>.</p>
       </article>
       <article>
         <h3>Research and publications</h3>
@@ -336,7 +338,7 @@
   <div class="wrap">
     <h2 id="h-edu">Education</h2>
     <ul class="edu">
-      <li><h3>Joint Certificate Programme in Artificial Intelligence and Machine Learning</h3><p>IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML)</p><p class="proj">Programme project: <a href="https://nishthaakalia.github.io/brain-tumor-mri-classification/">Brain tumour MRI classification: leakage-aware, calibrated, explainable</a></p></li>
+      <li><h3>Joint Certificate Programme in Artificial Intelligence and Machine Learning</h3><p>IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML)</p><p class="proj">Capstone project: <a href="https://nishthaakalia.github.io/brain-tumor-mri-classification/">Brain tumour MRI classification: leakage-aware, calibrated, explainable</a> (<a href="https://github.com/nishthaakalia/brain-tumor-mri-classification">repository</a>)</p><p class="proj">Also built during the course: <a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/">Potato leaf disease classification with YOLO11</a>, <a href="https://nishthaakalia.github.io/beed-ml-study/">BEED EEG seizure-type study</a>, <a href="https://nishthaakalia.github.io/pan-cancer-classification/">Pan-cancer tumour-type classification</a>.</p></li>
       <li><h3>Bachelor of Computer Applications (BCA)</h3><p>Mehr Chand Mahajan DAV College for Women, Panjab University, Chandigarh</p></li>
     </ul>
   </div>
