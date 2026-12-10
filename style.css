@@ -177,3 +177,65 @@ footer.site a{color:var(--amber2)}footer.site a:hover{color:var(--cream)}
 
 @media(max-width:980px){.brand-logo-full{display:none}.brand-logo-mono{display:block}}
 @media(max-width:640px){.brand-logo-mono{height:46px}}
+
+/* project groups and links */
+.group{font-size:clamp(24px,3vw,30px);color:var(--navy);margin:64px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.group-intro{margin-bottom:28px}
+.role{font-size:13px!important;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--red);margin:0 0 6px!important}
+.proj{margin-top:6px!important;font-size:15.5px!important}
+.dark .timeline a,.edu a{color:var(--amber2)}
+.dark .timeline a:hover,.edu a:hover{color:var(--cream)}
+
+/* theme toggle */
+.theme-toggle{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;margin-left:6px;padding:0;border-radius:50%;border:1.5px solid rgba(232,176,74,.55);background:transparent;color:var(--amber2);cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.theme-toggle:hover{background:rgba(232,176,74,.16);transform:rotate(-12deg)}
+.theme-toggle svg{grid-area:1/1;width:22px;height:22px;transition:opacity .35s ease,transform .45s ease}
+.theme-toggle .i-moon{opacity:0;transform:rotate(-60deg) scale(.5)}
+html.theme-anim,html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:background-color .4s ease,color .4s ease,border-color .4s ease,fill .4s ease!important}
+[data-theme=dark]{color-scheme:dark}
+
+/* light theme: parchment, navy text, gold and deep-red accents */
+[data-theme=light]{color-scheme:light;--gold-ink:#7E5310}
+[data-theme=light] .theme-toggle{color:var(--red);border-color:rgba(158,27,50,.45)}
+[data-theme=light] .theme-toggle:hover{background:rgba(158,27,50,.08)}
+[data-theme=light] .theme-toggle .i-sun{opacity:0;transform:rotate(90deg) scale(.5)}
+[data-theme=light] .theme-toggle .i-moon{opacity:1;transform:none}
+[data-theme=light] header.site{background:rgba(246,238,220,.95);border-bottom-color:rgba(126,83,16,.35)}
+[data-theme=light] nav a{color:var(--navy)}
+[data-theme=light] nav a:hover{background:rgba(232,176,74,.25);color:var(--red)}
+[data-theme=light] .wm{fill:var(--navy)}
+[data-theme=light] .brand:hover .brand-logo,[data-theme=light] .brand:focus-visible .brand-logo{filter:drop-shadow(0 0 6px rgba(126,83,16,.35))}
+[data-theme=light] .hero{background:radial-gradient(900px 480px at 85% -10%,rgba(232,176,74,.38),transparent 70%),linear-gradient(160deg,#FCF8EE 0%,#F6EEDC 50%,#EBDDBB 100%);color:var(--navy)}
+[data-theme=light] h1{color:var(--navy)}
+[data-theme=light] .h1-sub{color:var(--gold-ink)}
+[data-theme=light] .kicker{color:var(--red);border-color:rgba(158,27,50,.45)}
+[data-theme=light] .lead{color:var(--ink)}
+[data-theme=light] .ainative{color:var(--navy);border-left-color:var(--red)}
+[data-theme=light] .tags li{background:rgba(15,27,61,.05);border-color:rgba(15,27,61,.28);color:var(--navy)}
+[data-theme=light] .tags li:first-child{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+[data-theme=light] .hero .btn{border-color:var(--navy);color:var(--navy)}
+[data-theme=light] .hero .btn:hover{background:var(--navy);color:var(--cream)}
+[data-theme=light] .hero .btn.primary{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+[data-theme=light] .hero .btn.primary:hover{background:var(--amber2);border-color:var(--amber2)}
+[data-theme=light] .hero .btn.ghost{border-color:rgba(15,27,61,.4)}
+[data-theme=light] .arch{box-shadow:0 0 0 10px rgba(232,176,74,.18),0 26px 60px rgba(15,27,61,.28)}
+[data-theme=light] .metrics{background:rgba(126,83,16,.28);border-color:rgba(126,83,16,.28)}
+[data-theme=light] .metrics div{background:rgba(255,252,244,.92)}
+[data-theme=light] .metrics b{color:var(--red)}
+[data-theme=light] .metrics span{color:var(--muted)}
+[data-theme=light] section.dark{background:linear-gradient(180deg,#EDE2C6,#E7D9B6);color:var(--ink)}
+[data-theme=light] .dark h2,[data-theme=light] .dark h3{color:var(--navy)}
+[data-theme=light] .dark h2::after{background:var(--red)}
+[data-theme=light] .dark .intro{color:var(--ink)}
+[data-theme=light] .skill-grid article,[data-theme=light] .timeline article,[data-theme=light] .tools li,[data-theme=light] .edu li{background:rgba(255,252,244,.7);border-color:rgba(126,83,16,.3)}
+[data-theme=light] .skill-grid h3,[data-theme=light] .timeline h3,[data-theme=light] .edu h3{color:var(--red)}
+[data-theme=light] .chips li{background:#fff;border-color:rgba(15,27,61,.18);color:var(--ink)}
+[data-theme=light] .vendor,[data-theme=light] .rate{color:var(--muted)}
+[data-theme=light] .stars{color:#B07A1C}
+[data-theme=light] .edu p{color:var(--ink)}
+[data-theme=light] .dark .timeline a,[data-theme=light] .edu a{color:var(--royal)}
+[data-theme=light] .dark .timeline a:hover,[data-theme=light] .edu a:hover{color:var(--red)}
+[data-theme=light] footer.site{background:#E7D9B6;color:var(--ink);border-top-color:var(--red)}
+[data-theme=light] footer.site a{color:var(--royal)}
+[data-theme=light] footer.site a:hover{color:var(--red)}
+@media(max-width:640px){.brand{order:0}.theme-toggle{order:1;margin-left:auto}nav{order:2}}
