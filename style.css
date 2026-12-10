@@ -55,6 +55,15 @@ h1{font-size:clamp(38px,6vw,64px);color:var(--cream);margin-bottom:.35em}
 .btn.sm:hover{background:var(--royal);color:#fff}
 .btn.sm.primary{background:var(--navy);border-color:var(--navy);color:var(--cream)}
 .btn.sm.primary:hover{background:var(--royal);border-color:var(--royal);color:#fff}
+/* CV and cover letter download buttons */
+.btn-dl{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn-dl::before{content:"";width:17px;height:17px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.cta-docs{display:flex;flex-wrap:wrap;gap:12px;flex-basis:100%}
+.doc-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.doc-actions .btn{border-color:var(--navy);color:var(--navy)}
+.doc-actions .btn:hover{background:var(--navy);color:var(--cream)}
+.doc-actions .btn.primary{background:var(--amber);border-color:var(--amber);color:var(--navy);box-shadow:0 6px 18px rgba(232,176,74,.35)}
+.doc-actions .btn.primary:hover{background:var(--amber2);border-color:var(--amber2);color:var(--navy)}
 .portrait{display:flex;justify-content:center;margin-bottom:56px}
 .arch{position:relative;width:min(340px,100%);aspect-ratio:4/5;border-radius:999px 999px 18px 18px;border:3px solid var(--amber);background:linear-gradient(180deg,#1F3A8A,#0F1B3D);overflow:hidden;box-shadow:0 0 0 10px rgba(232,176,74,.12),0 30px 70px rgba(0,0,0,.45)}
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
@@ -171,6 +180,8 @@ footer.site a{color:var(--amber2)}footer.site a:hover{color:var(--cream)}
   .contact-list{grid-template-columns:1fr}
   section.light,section.dark{padding:60px 0}
   .cta .btn{flex:1 1 100%;text-align:center}
+  .doc-actions .btn{flex:1 1 100%;text-align:center}
+  .cta-docs .btn{flex:1 1 100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{header.site,.checker,.cta{display:none}}
