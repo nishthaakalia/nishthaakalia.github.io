@@ -204,6 +204,7 @@ html.theme-anim,html.theme-anim *,html.theme-anim *::before,html.theme-anim *::a
 [data-theme=light] nav a{color:var(--navy)}
 [data-theme=light] nav a:hover{background:rgba(232,176,74,.25);color:var(--red)}
 [data-theme=light] .wm{fill:var(--navy)}
+[data-theme=light] .subline{fill:#8A6418}
 [data-theme=light] .brand:hover .brand-logo,[data-theme=light] .brand:focus-visible .brand-logo{filter:drop-shadow(0 0 6px rgba(126,83,16,.35))}
 [data-theme=light] .hero{background:radial-gradient(900px 480px at 85% -10%,rgba(232,176,74,.38),transparent 70%),linear-gradient(160deg,#FCF8EE 0%,#F6EEDC 50%,#EBDDBB 100%);color:var(--navy)}
 [data-theme=light] h1{color:var(--navy)}
